@@ -19,3 +19,18 @@
 - summary: 
    Форма регистрации где поле - потверждение пароля не идентичен полю - пароль
   status: fail
+
+ bug-reports
+- summary: 
+      Ошибка 500 при вводе 30 символов в поле Last name
+    environment: 
+      Windows 8
+      Яндес Браузер 24.10.4.927
+    steps-to-reproduce: |
+      - Открыть форму регистрации
+      - Запонить все поля валидными данными, а в поле фамилия вести 30 символов
+      - Нажаать кнопку - регистрация
+    expected-result: 
+      Появляется сообщение об ошибке, поле фамилия должна содержать не более 20 символов
+    actual-result: 
+     Появляется ошибка - We're sorry, an internal error occurred.Our supporting staff has been notified of this error and will address the issue shortly.We apologize for the inconvenience.Please try clicking your browsers 'back' button or try reloading the home page.If you continue to receive this message, please try again in a little while.Thank you for your patience
