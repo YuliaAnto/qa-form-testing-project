@@ -1,1 +1,12 @@
+...
+- summary: 
+   Проверка валидного входа
+  status: pass
 
+- summary: 
+   Проверка пустого поля
+  status: fail
+
+- summary: 
+   Отображение товара в каталоге
+  status: fail
