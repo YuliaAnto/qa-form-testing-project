@@ -54,8 +54,7 @@
     - Ввести  в поле повтор пароля - Password!2
     - Нажать кнопку - Регистрация
   expected-result: 
-      Появляется сообщение об ошибке - We're sorry, an internal error occurred.Our supporting staff has been notified of this error and will address the issue shortly.We apologize for the inconvenience.Please try clicking your browsers 'back' button or try reloading the home page.If you continue to receive this message, please try again in a little while.Thank you for your patience
-
+      Появляется сообщение об ошибке- поле не должно превышать 20 символов
  - summary: 
    Форма регистрации где поле - email не валидно
   requirement: 
